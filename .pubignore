@@ -1,0 +1,5 @@
+.vscode/
+pic.png
+*.JPG
+pubspec.lock
+example/pubspec.lock
